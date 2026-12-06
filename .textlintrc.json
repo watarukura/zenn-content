@@ -13,7 +13,6 @@
     }
   },
   "rules": {
-    "web-plus-db": true,
     "ja-no-abusage": true,
     "ja-no-mixed-period": true,
     "ja-unnatural-alphabet": true,
