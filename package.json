@@ -39,7 +39,7 @@
     "zenn-cli": "^0.4.8"
   },
   "engines": {
-    "node": "24.13.1",
+    "node": "26.13.1",
     "pnpm": "11.6.0"
   },
   "packageManager": "pnpm@11.6.0"

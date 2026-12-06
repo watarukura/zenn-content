@@ -1,5 +1,4 @@
-audit:
-  level: high
+auditLevel: high
 
 allowBuilds:
   cpu-features: false
