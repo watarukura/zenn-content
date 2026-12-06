@@ -36,11 +36,10 @@
   "dependencies": {
     "markdownlint": "^0.40.0",
     "markdownlint-cli": "^0.48.0",
-    "textlint-rule-web-plus-db": "^1.1.5",
     "zenn-cli": "^0.4.8"
   },
   "engines": {
-    "node": "24.13.1",
+    "node": "26.13.1",
     "pnpm": "11.6.0"
   },
   "packageManager": "pnpm@11.6.0"
